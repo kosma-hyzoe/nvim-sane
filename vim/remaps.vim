@@ -14,19 +14,12 @@ map <C-j> <C-w>j
 map <C-k> <C-w>k
 map <C-l> <C-w>l
 
-" Move selection up/down
-vnoremap J :m '>+1<CR>gv=gv
-vnoremap K :m '<-2<CR>gv=gv
 
 " Center cursor while searching and scrolling
 nnoremap <C-d> <C-d>zz
 nnoremap <C-u> <C-u>zz
 nnoremap { {zz
 nnoremap } }zz
-
-" Center cursor while searching
-nnoremap n nzzzv
-nnoremap N Nzzzv
 
 " Center cursor while joining lines
 nnoremap J mzJ`z
@@ -41,6 +34,7 @@ vnoremap <c-x> "+d
 nnoremap <c-a> <Nop>
 map <c-a> ggVG
 
+" Move to end of word
 nnoremap <c-e> ge
 
 " Leader remaps
@@ -82,9 +76,12 @@ nnoremap <Esc> :nohlsearch<CR>
 
 " Neovim diff
 
+" Move selection up/down
+vnoremap J :m '>+1<CR>gv=gv
+vnoremap K :m '<-2<CR>gv=gv
+
 " Check file in shellcheck
 map <leader>sc :!clear && shellcheck -x %<CR>
-
 
 " Source vimrc
 noremap <leader>sv :source $MYVIMRC<CR>
